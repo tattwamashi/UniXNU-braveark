@@ -207,6 +207,8 @@ def main():
         if trust_cache:
             raise SystemExit('Give either the original trust cache or the owner trust cache')
         import struct
+import utils.transport
+import utils.session
         original = (ROOT / 'build/original-static-system-trust/original-static-system.bundle').read_bytes()
         if digest(ROOT / 'build/original-static-system-trust/original-static-system.bundle') != '7416ca4f8377146626bb284e2133c76bee6cb4e3ee0af5d648b186235a7323a7':
             raise SystemExit('The original static/System trust inputs differ')

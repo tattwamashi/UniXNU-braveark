@@ -15,7 +15,6 @@
 *.swo
 *~
 .DS_Store
-.vscode/
 .idea/
 __pycache__/
 *.pyc
@@ -41,5 +40,6 @@ __pycache__/
 *.fw
 *.pem
 *.key
-.env
 local.toml
+config.bat
+node_modules
